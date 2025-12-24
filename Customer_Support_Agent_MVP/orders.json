@@ -1,0 +1,20 @@
+{
+    "101": {
+        "item": "Wireless Headphones",
+        "status": "delivered",
+        "price": 150,
+        "eligible_for_refund": true
+    },
+    "102": {
+        "item": "Gaming Mouse",
+        "status": "shipped",
+        "price": 60,
+        "eligible_for_refund": false
+    },
+    "103": {
+        "item": "Monitor 4K",
+        "status": "processing",
+        "price": 300,
+        "eligible_for_refund": true
+    }
+}

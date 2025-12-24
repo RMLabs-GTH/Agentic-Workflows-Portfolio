@@ -1,0 +1,14 @@
+# Exclude sensitive keys
+.env
+
+# Exclude temporary data
+.tmp/
+__pycache__/
+*.py[cod]
+*$py.class
+market_research_report.md
+enriched_leads.csv
+orders_backup.json
+
+# DS_Store
+.DS_Store
